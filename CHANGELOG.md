@@ -6,6 +6,7 @@ Mudanças relevantes do Planner Comercial. Datas no formato AAAA-MM-DD. A autori
 
 - Entrega final no modelo "Residência em Software & IA" (Markdown, Word e PDF): código e camada de IA, integrações e modelos de explicação, guia de implantação, rastreabilidade das versões, prompts que falharam e equipe. A apresentação e o pitch ficam com o Heitor.
 - `documentacao/ia/PROMPTS-QUE-FALHARAM` (uma página) com os dois casos reais do histórico (v1 para v2 da explicação do caixa).
+- Usuário e senha da conta de teste descritos nos READMEs, nas duas entregas finais e na V3 (seção 38.11).
 - Papel do James (testes de funcionalidade e pesquisa sobre a legislação) nos READMEs, nas entregas finais e na V3.
 - Papel do Heitor nos READMEs, na entrega final e na documentação de requisitos V3 (seção 38.12): análise do problema, proposta da solução com a equipe e estrutura de comunicação do pitch.
 

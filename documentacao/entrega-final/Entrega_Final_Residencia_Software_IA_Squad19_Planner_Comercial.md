@@ -16,7 +16,8 @@ toc-title: Sumário
 |---|---|
 | Produto publicado (site e API) | https://planner-api-tvmg.onrender.com/ |
 | Repositório | https://github.com/lucasandare490/Avanade |
-| Conta de teste | `teste.planner.squad19@example.com` / `Testepl@annersquad19` (só dados fictícios) |
+| Conta de teste: usuário (e-mail) | `teste.planner.squad19@example.com` |
+| Conta de teste: senha | `Testepl@annersquad19` |
 | Documentação de requisitos (V3) | `documentacao/requisitos/` no repositório e no Google Drive |
 
 # 1. Link dos arquivos do MVP "AI-Powered"

@@ -14,7 +14,7 @@ Proyecto del **Squad 19** de la Residencia Tecnológica **Grow Up 2026.2** (Port
 
 **Cuenta de prueba en el sitio publicado** (compartida, solo con datos ficticios):
 
-| Correo | Contraseña |
+| Usuario (correo) | Contraseña |
 |---|---|
 | `teste.planner.squad19@example.com` | `Testepl@annersquad19` |
 
@@ -146,7 +146,7 @@ Mentor: **Eryson Moreira** (Avanade). Grupo: GROWUP-SENAC-N2. La autoría de cad
 - [Prototipo en Figma](https://www.figma.com/make/tJXFL2o4nYoZnZARUCkBLQ/Planner-Comercial-MVP-Design) y [documentación de diseño, tokens y capturas](documentacao/design/README.md)
 - [Carpeta de documentación del Squad 19](https://drive.google.com/drive/folders/1_4WXflZ5LvJ3yTbEgqiSV5Qw5S6jHoYp?usp=sharing)
 - [Análisis y levantamiento de requisitos de Split Pay y Planner Comercial](https://docs.google.com/document/d/1QoIXru-uVBmSDMy6YKjTAkVvk_0Q2kk5_WnfubFtVPU/edit?usp=sharing)
-- [Documentación de requisitos V3, actualizada el 25/11/2026](documentacao/requisitos/V3_Documentacao_de_planejamento_Planner_Comercial.pdf) ([Word](documentacao/requisitos/V3_Documentacao_de_planejamento_Planner_Comercial.docx)); [versión V3 en Drive](https://drive.google.com/file/d/16aQexHBvU7nw9nYGxjBcQ42R_R0iGbOT/view); [versión V2 en Drive](https://docs.google.com/document/d/13OdFEBoY3y_6TPt6pDJQwXycZW9mGdwy/edit?usp=sharing)
+- [Documentación de requisitos V3, actualizada el 25/11/2026](documentacao/requisitos/V3_Documentacao_de_planejamento_Planner_Comercial.pdf) ([Word](documentacao/requisitos/V3_Documentacao_de_planejamento_Planner_Comercial.docx)); [versión V3 en Drive](https://drive.google.com/file/d/1Im3KDvwtpje7YdJog12cvH4eeJ2OwOkQ/view); [versión V2 en Drive](https://docs.google.com/document/d/13OdFEBoY3y_6TPt6pDJQwXycZW9mGdwy/edit?usp=sharing)
 - [Entrega final en el modelo de la Residencia en Software e IA (PDF, en portugués)](documentacao/entrega-final/Entrega_Final_Residencia_Software_IA_Squad19_Planner_Comercial.pdf) · [Prompts que fallaron (1 página)](documentacao/ia/PROMPTS-QUE-FALHARAM.pdf)
 - [Documento de la entrega final (PDF, en portugués)](documentacao/entrega-final/Entrega_Final_GrowUp_Senac_Squad19_Planner_Comercial_Avanade.pdf)
 - [Entrega parcial](https://docs.google.com/document/d/16FiTQW6DRE6WRpWBlSeXzVHnP-lr3DfT/edit?usp=sharing)
