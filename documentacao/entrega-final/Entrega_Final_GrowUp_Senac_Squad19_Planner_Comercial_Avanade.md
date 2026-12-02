@@ -25,6 +25,7 @@ lang: pt-BR
 | Site publicado | https://planner-api-tvmg.onrender.com/ |
 | Conta de teste: usuário (e-mail) | `teste.planner.squad19@example.com` |
 | Conta de teste: senha | `Testepl@annersquad19` |
+| Documentação de requisitos (V3) | https://docs.google.com/document/d/1Im3KDvwtpje7YdJog12cvH4eeJ2OwOkQ/edit?usp=sharing |
 | Repositório | https://github.com/lucasandare490/Avanade |
 | Documento produzido por | Thayná Batista da Silva — design e prototipação de alta fidelidade ([Figma](https://www.figma.com/make/tJXFL2o4nYoZnZARUCkBLQ/Planner-Comercial-MVP-Design)), pesquisa e [levantamento de requisitos](https://docs.google.com/document/d/1QoIXru-uVBmSDMy6YKjTAkVvk_0Q2kk5_WnfubFtVPU/edit?usp=sharing), [documentação de requisitos](https://docs.google.com/document/d/13OdFEBoY3y_6TPt6pDJQwXycZW9mGdwy/edit?usp=sharing), README (PT/EN/ES), Scrum Master e testes |
 | Organização da equipe, Trello e entrevista com pessoas usuárias | Kleysson Teixeira da Cruz Junior |

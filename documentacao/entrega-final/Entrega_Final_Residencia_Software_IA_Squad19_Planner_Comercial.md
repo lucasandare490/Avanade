@@ -18,7 +18,7 @@ toc-title: Sumário
 | Repositório | https://github.com/lucasandare490/Avanade |
 | Conta de teste: usuário (e-mail) | `teste.planner.squad19@example.com` |
 | Conta de teste: senha | `Testepl@annersquad19` |
-| Documentação de requisitos (V3) | `documentacao/requisitos/` no repositório e no Google Drive |
+| Documentação de requisitos (V3) | https://docs.google.com/document/d/1Im3KDvwtpje7YdJog12cvH4eeJ2OwOkQ/edit?usp=sharing (também em `documentacao/requisitos/` no repositório) |
 
 # 1. Link dos arquivos do MVP "AI-Powered"
 
