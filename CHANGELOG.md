@@ -6,6 +6,9 @@ Mudanças relevantes do Planner Comercial. Datas no formato AAAA-MM-DD. A autori
 
 - Entrega final no modelo "Residência em Software & IA" (Markdown, Word e PDF): código e camada de IA, integrações e modelos de explicação, guia de implantação, rastreabilidade das versões, prompts que falharam e equipe. A apresentação e o pitch ficam com o Heitor.
 - `documentacao/ia/PROMPTS-QUE-FALHARAM` (uma página) com os dois casos reais do histórico (v1 para v2 da explicação do caixa).
+- Pitch deck em PowerPoint (`documentacao/pitch/Pitch_Deck_Split_Payment_e_credito.pptx`), linkado nos READMEs e nas entregas finais.
+- Perfil da conta de teste (Gerente, o administrador da loja; o site não tem outro perfil de administrador) nos READMEs, nas entregas finais e na V3; links do design no Figma Make e do pitch deck no Canva; link da V3 em toda citação nas entregas finais.
+- Link de compartilhamento da V3 no Google Drive nos READMEs e nas duas entregas finais.
 - Usuário e senha da conta de teste descritos nos READMEs, nas duas entregas finais e na V3 (seção 38.11).
 - Papel do James (testes de funcionalidade e pesquisa sobre a legislação) nos READMEs, nas entregas finais e na V3.
 - Papel do Heitor nos READMEs, na entrega final e na documentação de requisitos V3 (seção 38.12): análise do problema, proposta da solução com a equipe e estrutura de comunicação do pitch.

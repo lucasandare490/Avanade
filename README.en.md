@@ -14,9 +14,9 @@ Project by **Squad 19** of the **Grow Up 2026.2** Technology Residency (Porto Di
 
 **Test account on the live site** (shared, fictitious data only):
 
-| Username (email) | Password |
-|---|---|
-| `teste.planner.squad19@example.com` | `Testepl@annersquad19` |
+| Username (email) | Password | Role |
+|---|---|---|
+| `teste.planner.squad19@example.com` | `Testepl@annersquad19` | Gerente (administrator, full access; there is no other) |
 
 Anyone can use this account, so do not put real data in it. After 5 wrong passwords in a row, access is locked for 15 minutes for everyone. To test without that risk, create your own account under **Entrar → Cadastre-se** (Sign in → Sign up).
 
@@ -50,7 +50,7 @@ cd frontend && npm ci && VITE_MODO_DADOS=demo npm run dev
 **How to confirm it works**
 
 1. Open http://127.0.0.1:5173: the Planner Comercial start screen appears.
-2. Click **Sign in** and then **Sign up** to create an empty store. Or sign in with `gerente1@demo.local` and the password generated in `backend/.local/demo-password`.
+2. Click **Sign in** and then **Sign up** to create an empty store. Or sign in with `gerente1@demo.local` (there are also `financeiro1@demo.local` and `operador1@demo.local`) and the password generated in `backend/.local/demo-password`.
 3. The API answers `{"status":"UP"}` at http://127.0.0.1:8080/actuator/health.
 
 Use the menu to switch the interface to English or Spanish and the theme to light, dark or system.
@@ -63,7 +63,7 @@ Use the menu to switch the interface to English or Spanish and the theme to ligh
 <p align="center"><a href="https://www.youtube.com/watch?v=ID_DO_VIDEO"><img src="https://img.youtube.com/vi/ID_DO_VIDEO/maxresdefault.jpg" alt="Watch the Planner Comercial pitch" width="720"></a></p>
 -->
 
-[Recording script (Portuguese)](documentacao/pitch/ROTEIRO-PITCH.md)
+[Pitch deck on Canva](https://canva.link/no37b980necue99) ([PowerPoint](documentacao/pitch/Pitch_Deck_Split_Payment_e_credito.pptx)) · [Recording script (Portuguese)](documentacao/pitch/ROTEIRO-PITCH.md)
 
 <p align="center"><img alt="Java 21" src="https://img.shields.io/badge/Java-21-E76F00?logo=openjdk&logoColor=white"> <img alt="Spring Boot" src="https://img.shields.io/badge/Spring_Boot-3.5-6DB33F?logo=springboot&logoColor=white"> <img alt="React 19" src="https://img.shields.io/badge/React-19-149ECA?logo=react&logoColor=white"> <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript&logoColor=white"> <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-Supabase-4169E1?logo=postgresql&logoColor=white"> <img alt="Kotlin" src="https://img.shields.io/badge/Android-Kotlin-7F52FF?logo=kotlin&logoColor=white"> <img alt="Languages" src="https://img.shields.io/badge/PT_·_EN_·_ES-0E7490"> <img alt="WCAG" src="https://img.shields.io/badge/WCAG_2.1-AA-15803D"></p>
 
@@ -132,7 +132,7 @@ Screenshots from the demo (fictitious data). Every screen is available in Portug
 
 | Person | Role in the squad | Recorded contributions |
 |---|---|---|
-| **Thayná Batista da Silva** | Scrum Master; design and prototyping; research; requirements documentation; README in Portuguese, English and Spanish; testing | High-fidelity prototype in [Figma](https://www.figma.com/make/tJXFL2o4nYoZnZARUCkBLQ/Planner-Comercial-MVP-Design); research and requirements gathering for Split Pay and Planner Comercial; requirements documentation. In the final delivery: corrected core problem (decapitalization); sign-in with lock, attempts warning, email recovery, eye button, Remember me and Sign up; light, dark and system themes; PT/EN/ES languages; **i** icons with explanations; audit checkers; in-app working capital (diagnosis, offers, contracting, installments, payoff and withdrawal); tax reform and cash (IBS/CBS credits with NF-e reading, selling price, supplier terms, advances and accountant package); site and API in a single deploy on Render, with production updated, and Vercel no longer used; fix of the production financial rule (V13), which brings the split back to sales and lets older sales recover their split; sign-in attempt limit stored in the database, without storing the IP; accessibility (screen reader and WCAG AA contrast); requirements documentation V3, also on Drive; final delivery document (Markdown, Word and PDF) and recovery email guide; visual README and pitch script; test account for the published site; README test counts updated automatically and checked by CI; record of each member's role and work; new backend, unit and browser tests |
+| **Thayná Batista da Silva** | Scrum Master; design and prototyping; research; requirements documentation; README in Portuguese, English and Spanish; testing | High-fidelity prototype in [Figma Make](https://www.figma.com/make/tJXFL2o4nYoZnZARUCkBLQ/Planner-Comercial-MVP-Design); research and requirements gathering for Split Pay and Planner Comercial; requirements documentation. In the final delivery: corrected core problem (decapitalization); sign-in with lock, attempts warning, email recovery, eye button, Remember me and Sign up; light, dark and system themes; PT/EN/ES languages; **i** icons with explanations; audit checkers; in-app working capital (diagnosis, offers, contracting, installments, payoff and withdrawal); tax reform and cash (IBS/CBS credits with NF-e reading, selling price, supplier terms, advances and accountant package); site and API in a single deploy on Render, with production updated, and Vercel no longer used; fix of the production financial rule (V13), which brings the split back to sales and lets older sales recover their split; sign-in attempt limit stored in the database, without storing the IP; accessibility (screen reader and WCAG AA contrast); requirements documentation V3, also on Drive; final delivery document (Markdown, Word and PDF) and recovery email guide; visual README and pitch script; test account for the published site; README test counts updated automatically and checked by CI; record of each member's role and work; new backend, unit and browser tests |
 | **Kássio Lima de Oliveira** | Back end, database and deployment | Back-end and database development; project deployment; participation in front-end validation; backend–frontend integration with persistence; operation recovery; secure password recovery flow; Supabase setup; deployment on Render (API) and Vercel (website); monitoring and backup routine |
 | **Lucas André Cardoso de Lima** | Web and Android front end; back-end and database features | First version of the web dashboard (React and TypeScript) and of the Android app (Kotlin), from the team's prototype; simulated sale flow (enter and review the amount, history, detail with tax, fee and net); expenses, period comparison, projection of inflows and outflows and weekly cash closing. On the back end (Java/Spring and PostgreSQL): store and manager sign-up, editing the business according to permissions, sales, expense and tax reports with CSV, expense category suggestion, the rule in force on the sale date and split recovery without charging again. Documentation of the contracts between site, app and API, with success and failure examples; review of the 516 criteria with evidence and open items; tests, accessibility, small screens and connection failures; database restore check (15 tables); development reports, demo script and data; presenting the interface at mentoring; preparing and testing the hosting package |
 | **Kleysson Teixeira da Cruz Junior** | Team organization and user interviews | Organized and split the team's tasks; set up and kept the Trello board up to date, with the development team's tasks; visual value journey/flow and visual navigation map for the development team to work from, together with the requirements documentation; user interviews and support in field research; support in writing the documentation; MVP README review; created and shared the project's [initial repository](https://github.com/Kleyssonteixeirapf/projeto-split-tributario) on GitHub; recorded the activities on Discord; support for general project tasks |
@@ -143,10 +143,10 @@ Mentor: **Eryson Moreira** (Avanade). Class: GROWUP-SENAC-N2. The authorship of 
 
 ## Project documents
 
-- [Figma prototype](https://www.figma.com/make/tJXFL2o4nYoZnZARUCkBLQ/Planner-Comercial-MVP-Design) and [design documentation, tokens and screenshots](documentacao/design/README.md)
+- [Figma Make prototype](https://www.figma.com/make/tJXFL2o4nYoZnZARUCkBLQ/Planner-Comercial-MVP-Design) and [design documentation, tokens and screenshots](documentacao/design/README.md)
 - [Squad 19 documentation folder](https://drive.google.com/drive/folders/1_4WXflZ5LvJ3yTbEgqiSV5Qw5S6jHoYp?usp=sharing)
 - [Split Pay and Planner Comercial analysis and requirements gathering](https://docs.google.com/document/d/1QoIXru-uVBmSDMy6YKjTAkVvk_0Q2kk5_WnfubFtVPU/edit?usp=sharing)
-- [Requirements documentation V3, updated 2026-11-25](documentacao/requisitos/V3_Documentacao_de_planejamento_Planner_Comercial.pdf) ([Word](documentacao/requisitos/V3_Documentacao_de_planejamento_Planner_Comercial.docx)); [V3 version on Drive](https://drive.google.com/file/d/1Im3KDvwtpje7YdJog12cvH4eeJ2OwOkQ/view); [V2 version on Drive](https://docs.google.com/document/d/13OdFEBoY3y_6TPt6pDJQwXycZW9mGdwy/edit?usp=sharing)
+- [Requirements documentation V3, updated 2026-12-02](documentacao/requisitos/V3_Documentacao_de_planejamento_Planner_Comercial.pdf) ([Word](documentacao/requisitos/V3_Documentacao_de_planejamento_Planner_Comercial.docx)); [V3 version on Drive](https://docs.google.com/document/d/1Im3KDvwtpje7YdJog12cvH4eeJ2OwOkQ/edit?usp=sharing); [V2 version on Drive](https://docs.google.com/document/d/13OdFEBoY3y_6TPt6pDJQwXycZW9mGdwy/edit?usp=sharing)
 - [Final delivery in the Software & AI Residency template (PDF, in Portuguese)](documentacao/entrega-final/Entrega_Final_Residencia_Software_IA_Squad19_Planner_Comercial.pdf) · [Failed prompts (1 page)](documentacao/ia/PROMPTS-QUE-FALHARAM.pdf)
 - [Final delivery document (PDF, in Portuguese)](documentacao/entrega-final/Entrega_Final_GrowUp_Senac_Squad19_Planner_Comercial_Avanade.pdf)
 - [Partial delivery](https://docs.google.com/document/d/16FiTQW6DRE6WRpWBlSeXzVHnP-lr3DfT/edit?usp=sharing)
