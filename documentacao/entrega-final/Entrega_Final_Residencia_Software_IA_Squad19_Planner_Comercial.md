@@ -174,4 +174,4 @@ Material de apoio no repositório para a apresentação:
 | Lucas André Cardoso de Lima | Primeira versão do painel web e do aplicativo Android; relatórios, despesas e projeção; validador e versão 2 da explicação do caixa, sugestão de categoria e explicação do split; testes e documentação dos contratos da API |
 | Kleysson Teixeira da Cruz Junior | Organização das demandas; quadro no Trello; jornada, fluxo de valor e mapa de navegação; entrevistas com usuários; repositório inicial no GitHub; registro no Discord |
 | Heitor Sette Couto de Melo | Análise e compreensão do problema; proposta da solução em paralelo com a equipe; estrutura de comunicação do pitch; apresentação do pitch |
-| James Bernardino da Silva Neto | Integrante da squad |
+| James Bernardino da Silva Neto | Testes de funcionalidade; pesquisa sobre a legislação |
