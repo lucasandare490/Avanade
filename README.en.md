@@ -14,7 +14,7 @@ Project by **Squad 19** of the **Grow Up 2026.2** Technology Residency (Porto Di
 
 **Test account on the live site** (shared, fictitious data only):
 
-| Email | Password |
+| Username (email) | Password |
 |---|---|
 | `teste.planner.squad19@example.com` | `Testepl@annersquad19` |
 
@@ -125,8 +125,8 @@ Screenshots from the demo (fictitious data). Every screen is available in Portug
 - **Kássio Lima de Oliveira:** back-end and database development, project deployment and participation in front-end validation.
 - **Lucas André Cardoso de Lima:** front-end code (web and Android) and back-end features up to the partial delivery.
 - **Kleysson Teixeira da Cruz Junior:** team organization (Trello) and user interviews.
-- **Heitor Sette Couto de Melo:** pitch deck presentation.
-- **James Bernardino da Silva Neto:** squad member.
+- **Heitor Sette Couto de Melo:** problem analysis and understanding, solution proposal together with the team and pitch communication structure.
+- **James Bernardino da Silva Neto:** functional testing and research on the legislation.
 
 ### What each person did
 
@@ -136,8 +136,8 @@ Screenshots from the demo (fictitious data). Every screen is available in Portug
 | **Kássio Lima de Oliveira** | Back end, database and deployment | Back-end and database development; project deployment; participation in front-end validation; backend–frontend integration with persistence; operation recovery; secure password recovery flow; Supabase setup; deployment on Render (API) and Vercel (website); monitoring and backup routine |
 | **Lucas André Cardoso de Lima** | Web and Android front end; back-end and database features | First version of the web dashboard (React and TypeScript) and of the Android app (Kotlin), from the team's prototype; simulated sale flow (enter and review the amount, history, detail with tax, fee and net); expenses, period comparison, projection of inflows and outflows and weekly cash closing. On the back end (Java/Spring and PostgreSQL): store and manager sign-up, editing the business according to permissions, sales, expense and tax reports with CSV, expense category suggestion, the rule in force on the sale date and split recovery without charging again. Documentation of the contracts between site, app and API, with success and failure examples; review of the 516 criteria with evidence and open items; tests, accessibility, small screens and connection failures; database restore check (15 tables); development reports, demo script and data; presenting the interface at mentoring; preparing and testing the hosting package |
 | **Kleysson Teixeira da Cruz Junior** | Team organization and user interviews | Organized and split the team's tasks; set up and kept the Trello board up to date, with the development team's tasks; visual value journey/flow and visual navigation map for the development team to work from, together with the requirements documentation; user interviews and support in field research; support in writing the documentation; MVP README review; created and shared the project's [initial repository](https://github.com/Kleyssonteixeirapf/projeto-split-tributario) on GitHub; recorded the activities on Discord; support for general project tasks |
-| **Heitor Sette Couto de Melo** | Pitch | Pitch deck presentation |
-| **James Bernardino da Silva Neto** | Squad member | — |
+| **Heitor Sette Couto de Melo** | Problem, solution and pitch | Problem analysis and understanding; solution proposal in parallel with the team; pitch communication structure; pitch deck presentation |
+| **James Bernardino da Silva Neto** | Testing and legislation | Functional testing; research on the legislation |
 
 Mentor: **Eryson Moreira** (Avanade). Class: GROWUP-SENAC-N2. The authorship of every code change can be checked in the [commit history](https://github.com/lucasandare490/Avanade/commits/main) and in [CHANGELOG.md](CHANGELOG.md).
 
@@ -146,7 +146,8 @@ Mentor: **Eryson Moreira** (Avanade). Class: GROWUP-SENAC-N2. The authorship of 
 - [Figma prototype](https://www.figma.com/make/tJXFL2o4nYoZnZARUCkBLQ/Planner-Comercial-MVP-Design) and [design documentation, tokens and screenshots](documentacao/design/README.md)
 - [Squad 19 documentation folder](https://drive.google.com/drive/folders/1_4WXflZ5LvJ3yTbEgqiSV5Qw5S6jHoYp?usp=sharing)
 - [Split Pay and Planner Comercial analysis and requirements gathering](https://docs.google.com/document/d/1QoIXru-uVBmSDMy6YKjTAkVvk_0Q2kk5_WnfubFtVPU/edit?usp=sharing)
-- [Requirements documentation V3, updated 2026-11-25](documentacao/requisitos/V3_Documentacao_de_planejamento_Planner_Comercial.pdf) ([Word](documentacao/requisitos/V3_Documentacao_de_planejamento_Planner_Comercial.docx)); [V3 version on Drive](https://drive.google.com/file/d/1rSDZycJjF_Ck42qUsTlupGzmO3LwQktB/view); [V2 version on Drive](https://docs.google.com/document/d/13OdFEBoY3y_6TPt6pDJQwXycZW9mGdwy/edit?usp=sharing)
+- [Requirements documentation V3, updated 2026-11-25](documentacao/requisitos/V3_Documentacao_de_planejamento_Planner_Comercial.pdf) ([Word](documentacao/requisitos/V3_Documentacao_de_planejamento_Planner_Comercial.docx)); [V3 version on Drive](https://drive.google.com/file/d/1Im3KDvwtpje7YdJog12cvH4eeJ2OwOkQ/view); [V2 version on Drive](https://docs.google.com/document/d/13OdFEBoY3y_6TPt6pDJQwXycZW9mGdwy/edit?usp=sharing)
+- [Final delivery in the Software & AI Residency template (PDF, in Portuguese)](documentacao/entrega-final/Entrega_Final_Residencia_Software_IA_Squad19_Planner_Comercial.pdf) · [Failed prompts (1 page)](documentacao/ia/PROMPTS-QUE-FALHARAM.pdf)
 - [Final delivery document (PDF, in Portuguese)](documentacao/entrega-final/Entrega_Final_GrowUp_Senac_Squad19_Planner_Comercial_Avanade.pdf)
 - [Partial delivery](https://docs.google.com/document/d/16FiTQW6DRE6WRpWBlSeXzVHnP-lr3DfT/edit?usp=sharing)
 - [Final delivery record](documentacao/ENTREGA-FINAL-2026-11-18.md) (in Portuguese): what changed, how it was tested and what is pending

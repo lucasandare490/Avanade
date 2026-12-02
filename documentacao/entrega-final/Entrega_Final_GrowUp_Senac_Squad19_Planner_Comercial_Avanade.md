@@ -23,6 +23,8 @@ lang: pt-BR
 | Mentor | Eryson Moreira |
 | Versão | MVP acadêmico publicado |
 | Site publicado | https://planner-api-tvmg.onrender.com/ |
+| Conta de teste: usuário (e-mail) | `teste.planner.squad19@example.com` |
+| Conta de teste: senha | `Testepl@annersquad19` |
 | Repositório | https://github.com/lucasandare490/Avanade |
 | Documento produzido por | Thayná Batista da Silva — design e prototipação de alta fidelidade ([Figma](https://www.figma.com/make/tJXFL2o4nYoZnZARUCkBLQ/Planner-Comercial-MVP-Design)), pesquisa e [levantamento de requisitos](https://docs.google.com/document/d/1QoIXru-uVBmSDMy6YKjTAkVvk_0Q2kk5_WnfubFtVPU/edit?usp=sharing), [documentação de requisitos](https://docs.google.com/document/d/13OdFEBoY3y_6TPt6pDJQwXycZW9mGdwy/edit?usp=sharing), README (PT/EN/ES), Scrum Master e testes |
 | Organização da equipe, Trello e entrevista com pessoas usuárias | Kleysson Teixeira da Cruz Junior |
@@ -35,8 +37,8 @@ lang: pt-BR
 | Kássio Lima de Oliveira | Desenvolvimento do back-end e do banco de dados; deploy do projeto (Render e Vercel); participação nas validações do front-end; integração backend–frontend; Supabase |
 | Lucas André Cardoso de Lima | Primeira versão do painel web (React e TypeScript) e do aplicativo Android (Kotlin); venda simulada, histórico e detalhe; despesas, comparação entre períodos, projeção e caixa semanal; no back-end, cadastro da loja e do gerente, edição do estabelecimento por permissão, relatórios com CSV, sugestão de categorias, regra vigente na data da venda e recuperação do split; contratos da API com exemplos; revisão dos 516 critérios; testes, acessibilidade e telas menores; verificação da restauração do banco; relatórios, roteiro e dados da demonstração; apresentação na mentoria; pacote de hospedagem |
 | Kleysson Teixeira da Cruz Junior | Organização e divisão das demandas da equipe; estruturação e atualização do quadro no Trello, com as demandas da equipe de desenvolvimento; jornada e fluxo de valor visual e mapa de navegação visual para a equipe de desenvolvimento, junto com a documentação de requisitos; entrevistas com pessoas usuárias e auxílio na pesquisa de campo; auxílio na elaboração da documentação; criação e compartilhamento do repositório inicial no GitHub; registro das atividades no Discord; suporte nas demandas gerais do projeto |
-| Heitor Sette Couto de Melo | Apresentação do pitch deck |
-| James Bernardino da Silva Neto | Integrante da squad |
+| Heitor Sette Couto de Melo | Análise e compreensão do problema; proposta da solução em paralelo com a equipe; organização da estrutura de comunicação do pitch; apresentação do pitch deck |
+| James Bernardino da Silva Neto | Testes de funcionalidade; pesquisa sobre a legislação |
 
 > **LIMITE DE RESPONSABILIDADE**
 > O recolhimento oficial de IBS/CBS depende de integração com instituição autorizada e homologação. No MVP, vendas, despesas e usuários ficam salvos de verdade no banco de dados; pagamentos, separação do tributo e roteamento são **simulados** e identificados como tal. Percentuais de exemplo não são legislação.

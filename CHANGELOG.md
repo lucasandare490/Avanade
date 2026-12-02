@@ -2,6 +2,14 @@
 
 Mudanças relevantes do Planner Comercial. Datas no formato AAAA-MM-DD. A autoria de cada mudança está no histórico de commits.
 
+## 2026-12-02 — Entrega final no modelo da Residência e papel do Heitor (Thayná Batista da Silva)
+
+- Entrega final no modelo "Residência em Software & IA" (Markdown, Word e PDF): código e camada de IA, integrações e modelos de explicação, guia de implantação, rastreabilidade das versões, prompts que falharam e equipe. A apresentação e o pitch ficam com o Heitor.
+- `documentacao/ia/PROMPTS-QUE-FALHARAM` (uma página) com os dois casos reais do histórico (v1 para v2 da explicação do caixa).
+- Usuário e senha da conta de teste descritos nos READMEs, nas duas entregas finais e na V3 (seção 38.11).
+- Papel do James (testes de funcionalidade e pesquisa sobre a legislação) nos READMEs, nas entregas finais e na V3.
+- Papel do Heitor nos READMEs, na entrega final e na documentação de requisitos V3 (seção 38.12): análise do problema, proposta da solução com a equipe e estrutura de comunicação do pitch.
+
 ## 2026-11-26 — Contribuições da Thayná completas (Thayná Batista da Silva)
 
 - READMEs (PT/EN/ES), entrega final e documentação de requisitos V3 (seção 38.12, também no Drive) passam a listar o que faltava do trabalho da Thayná: correção da regra financeira da produção (V13), limite de tentativas de acesso guardado no banco sem guardar o IP, acessibilidade, documento da entrega final, conta de teste do site publicado, contagem automática de testes conferida pelo CI e registro do que cada pessoa fez.
