@@ -63,7 +63,7 @@ Use el menú para cambiar la interfaz a español o inglés y el tema a claro, os
 <p align="center"><a href="https://www.youtube.com/watch?v=ID_DO_VIDEO"><img src="https://img.youtube.com/vi/ID_DO_VIDEO/maxresdefault.jpg" alt="Ver el pitch del Planner Comercial" width="720"></a></p>
 -->
 
-[Pitch deck en Canva](https://canva.link/no37b980necue99) · [Guion de la grabación (en portugués)](documentacao/pitch/ROTEIRO-PITCH.md)
+[Pitch deck en Canva](https://canva.link/no37b980necue99) ([PowerPoint](documentacao/pitch/Pitch_Deck_Split_Payment_e_credito.pptx)) · [Guion de la grabación (en portugués)](documentacao/pitch/ROTEIRO-PITCH.md)
 
 <p align="center"><img alt="Java 21" src="https://img.shields.io/badge/Java-21-E76F00?logo=openjdk&logoColor=white"> <img alt="Spring Boot" src="https://img.shields.io/badge/Spring_Boot-3.5-6DB33F?logo=springboot&logoColor=white"> <img alt="React 19" src="https://img.shields.io/badge/React-19-149ECA?logo=react&logoColor=white"> <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript&logoColor=white"> <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-Supabase-4169E1?logo=postgresql&logoColor=white"> <img alt="Kotlin" src="https://img.shields.io/badge/Android-Kotlin-7F52FF?logo=kotlin&logoColor=white"> <img alt="Idiomas" src="https://img.shields.io/badge/PT_·_EN_·_ES-0E7490"> <img alt="WCAG" src="https://img.shields.io/badge/WCAG_2.1-AA-15803D"></p>
 

@@ -20,7 +20,7 @@ toc-title: Sumário
 | Conta de teste: senha | `Testepl@annersquad19` |
 | Perfil da conta de teste | Gerente, o administrador da loja, com acesso a todas as telas e ações. O site publicado não tem outro perfil de administrador: toda conta criada em **Cadastre-se** é Gerente da própria loja. |
 | Documentação de requisitos (V3) | https://docs.google.com/document/d/1Im3KDvwtpje7YdJog12cvH4eeJ2OwOkQ/edit?usp=sharing (também em `documentacao/requisitos/` no repositório) |
-| Pitch deck | https://canva.link/no37b980necue99 |
+| Pitch deck | https://canva.link/no37b980necue99 (PowerPoint em `documentacao/pitch/Pitch_Deck_Split_Payment_e_credito.pptx` no repositório) |
 | Protótipo no Figma Make | https://www.figma.com/make/tJXFL2o4nYoZnZARUCkBLQ/Planner-Comercial-MVP-Design |
 
 # 1. Link dos arquivos do MVP "AI-Powered"
@@ -165,7 +165,7 @@ Tudo o que entrou no projeto passou pelos testes automáticos e pela revisão da
 
 Material de apoio no repositório para a apresentação:
 
-- Pitch deck no Canva: https://canva.link/no37b980necue99
+- Pitch deck no Canva: https://canva.link/no37b980necue99 (PowerPoint: `documentacao/pitch/Pitch_Deck_Split_Payment_e_credito.pptx`)
 - Roteiro do pitch: `documentacao/pitch/ROTEIRO-PITCH.md` (também em Word e PDF).
 - Roteiro da demonstração: `frontend/documentacao/ROTEIRO-DE-DEMONSTRACAO.md`.
 - Fatos de IA para os itens 2.2 e 2.3: seções 1.2 e 1.5 deste documento (custo atual zero por chamada, plano B quando a IA falha, validador contra alucinação, testes automáticos).
