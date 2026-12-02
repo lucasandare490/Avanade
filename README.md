@@ -14,9 +14,9 @@ Projeto da **Squad 19** da Residência Tecnológica **Grow Up 2026.2** (Porto Di
 
 **Conta de teste no site publicado** (compartilhada, só com dados fictícios):
 
-| Usuário (e-mail) | Senha |
-|---|---|
-| `teste.planner.squad19@example.com` | `Testepl@annersquad19` |
+| Usuário (e-mail) | Senha | Perfil |
+|---|---|---|
+| `teste.planner.squad19@example.com` | `Testepl@annersquad19` | Gerente (administrador, acesso total; não há outro) |
 
 Qualquer pessoa pode usar essa conta, então não coloque dados reais nela. Depois de 5 senhas erradas seguidas, o acesso fica bloqueado por 15 minutos para todo mundo. Para testar sem esse risco, crie a sua própria conta em **Entrar → Cadastre-se**.
 
@@ -50,7 +50,7 @@ cd frontend && npm ci && VITE_MODO_DADOS=demo npm run dev
 **Como confirmar que funcionou**
 
 1. Abra http://127.0.0.1:5173: aparece a tela de entrada do Planner Comercial.
-2. Clique em **Entrar** e depois em **Cadastre-se** para criar uma loja vazia. Ou entre com `gerente1@demo.local` e a senha gerada em `backend/.local/demo-password`.
+2. Clique em **Entrar** e depois em **Cadastre-se** para criar uma loja vazia. Ou entre com `gerente1@demo.local` (também há `financeiro1@demo.local` e `operador1@demo.local`) e a senha gerada em `backend/.local/demo-password`.
 3. A API responde `{"status":"UP"}` em http://127.0.0.1:8080/actuator/health.
 
 ## Pitch em vídeo
@@ -61,7 +61,7 @@ cd frontend && npm ci && VITE_MODO_DADOS=demo npm run dev
 <p align="center"><a href="https://www.youtube.com/watch?v=ID_DO_VIDEO"><img src="https://img.youtube.com/vi/ID_DO_VIDEO/maxresdefault.jpg" alt="Assistir ao pitch do Planner Comercial" width="720"></a></p>
 -->
 
-[Roteiro da gravação](documentacao/pitch/ROTEIRO-PITCH.md)
+[Pitch deck no Canva](https://canva.link/no37b980necue99) · [Roteiro da gravação](documentacao/pitch/ROTEIRO-PITCH.md)
 
 <p align="center"><img alt="Java 21" src="https://img.shields.io/badge/Java-21-E76F00?logo=openjdk&logoColor=white"> <img alt="Spring Boot" src="https://img.shields.io/badge/Spring_Boot-3.5-6DB33F?logo=springboot&logoColor=white"> <img alt="React 19" src="https://img.shields.io/badge/React-19-149ECA?logo=react&logoColor=white"> <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript&logoColor=white"> <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-Supabase-4169E1?logo=postgresql&logoColor=white"> <img alt="Kotlin" src="https://img.shields.io/badge/Android-Kotlin-7F52FF?logo=kotlin&logoColor=white"> <img alt="Idiomas" src="https://img.shields.io/badge/PT_·_EN_·_ES-0E7490"> <img alt="WCAG" src="https://img.shields.io/badge/WCAG_2.1-AA-15803D"></p>
 
@@ -130,7 +130,7 @@ Prints da demonstração (dados fictícios). Todas as telas existem em portuguê
 
 | Pessoa | Papel na squad | Contribuições registradas |
 |---|---|---|
-| **Thayná Batista da Silva** | Scrum Master; design e prototipação; pesquisa; documentação de requisitos; README em português, inglês e espanhol; testes | Protótipo de alta fidelidade no [Figma](https://www.figma.com/make/tJXFL2o4nYoZnZARUCkBLQ/Planner-Comercial-MVP-Design); pesquisa e levantamento de requisitos do Split Pay e do Planner Comercial; documentação de requisitos. Na entrega final: correção do problema central (descapitalização); login com bloqueio, aviso de tentativas, recuperação por e-mail, botão de olho, Lembrar de mim e Cadastre-se; temas claro, escuro e do sistema; idiomas PT/EN/ES; ícones **i** com explicações; verificadores de auditoria; capital de giro dentro do app (diagnóstico, ofertas, contratação, parcelas, quitação e desistência); Reforma no caixa (créditos de IBS/CBS com leitura da NF-e, preço de venda, prazo com fornecedores, antecipação e pacote do contador); site e API num único deploy no Render, com a produção atualizada, e fim do uso da Vercel; correção da regra financeira da produção (V13), que devolve o split às vendas e permite recuperar o split das vendas antigas; limite de tentativas de acesso guardado no banco, sem guardar o IP; acessibilidade (leitor de tela e contraste WCAG AA); documentação de requisitos V3, também no Drive; documento da entrega final (Markdown, Word e PDF) e guia do e-mail de recuperação; README visual e roteiro do pitch; conta de teste do site publicado; contagem de testes do README automática e conferida pelo CI; registro dos papéis e do que cada pessoa fez; testes novos de backend, unitários e de navegador |
+| **Thayná Batista da Silva** | Scrum Master; design e prototipação; pesquisa; documentação de requisitos; README em português, inglês e espanhol; testes | Protótipo de alta fidelidade no [Figma Make](https://www.figma.com/make/tJXFL2o4nYoZnZARUCkBLQ/Planner-Comercial-MVP-Design); pesquisa e levantamento de requisitos do Split Pay e do Planner Comercial; documentação de requisitos. Na entrega final: correção do problema central (descapitalização); login com bloqueio, aviso de tentativas, recuperação por e-mail, botão de olho, Lembrar de mim e Cadastre-se; temas claro, escuro e do sistema; idiomas PT/EN/ES; ícones **i** com explicações; verificadores de auditoria; capital de giro dentro do app (diagnóstico, ofertas, contratação, parcelas, quitação e desistência); Reforma no caixa (créditos de IBS/CBS com leitura da NF-e, preço de venda, prazo com fornecedores, antecipação e pacote do contador); site e API num único deploy no Render, com a produção atualizada, e fim do uso da Vercel; correção da regra financeira da produção (V13), que devolve o split às vendas e permite recuperar o split das vendas antigas; limite de tentativas de acesso guardado no banco, sem guardar o IP; acessibilidade (leitor de tela e contraste WCAG AA); documentação de requisitos V3, também no Drive; documento da entrega final (Markdown, Word e PDF) e guia do e-mail de recuperação; README visual e roteiro do pitch; conta de teste do site publicado; contagem de testes do README automática e conferida pelo CI; registro dos papéis e do que cada pessoa fez; testes novos de backend, unitários e de navegador |
 | **Kássio Lima de Oliveira** | Back-end, banco de dados e deploy | Desenvolvimento do back-end e do banco de dados; deploy do projeto; participação nas validações do front-end; integração entre backend e frontend com persistência; recuperação de operações; fluxo seguro de recuperação de senha; configuração do Supabase; deploy no Render (API) e na Vercel (site); monitoramento e rotina de backup |
 | **Lucas André Cardoso de Lima** | Front-end web e Android; funcionalidades do back-end e do banco | Primeira versão do painel web (React e TypeScript) e do aplicativo Android (Kotlin), a partir do protótipo da equipe; fluxo da venda simulada (informar e revisar o valor, histórico, detalhe com tributo, taxa e líquido); despesas, comparação entre períodos, projeção de entradas e saídas e fechamento semanal do caixa. No back-end (Java/Spring e PostgreSQL): cadastro da loja e do gerente, edição do estabelecimento conforme a permissão, relatórios de vendas, despesas e tributos com CSV, sugestão de categorias de despesas, regra vigente na data da venda e recuperação do split sem cobrar de novo. Documentação dos contratos entre site, aplicativo e API, com exemplos de sucesso e falha; revisão dos 516 critérios com evidências e pendências; testes, acessibilidade, telas menores e falhas de conexão; verificação da restauração do banco (15 tabelas); relatórios de desenvolvimento, roteiro e dados da demonstração; apresentação da interface na mentoria; preparação e teste do pacote de hospedagem |
 | **Kleysson Teixeira da Cruz Junior** | Organização da equipe e entrevistas com pessoas usuárias | Organização e divisão das demandas da equipe; estruturação e atualização do quadro no Trello, com as demandas da equipe de desenvolvimento; jornada e fluxo de valor visual e mapa de navegação visual para a equipe de desenvolvimento se basear, junto com a documentação de requisitos; entrevistas com usuários e auxílio na pesquisa de campo; auxílio na elaboração da documentação; revisão do README do MVP; criação e compartilhamento do [repositório inicial](https://github.com/Kleyssonteixeirapf/projeto-split-tributario) do projeto no GitHub; registro das atividades no Discord; suporte nas demandas gerais do projeto |
@@ -141,7 +141,7 @@ Mentor: **Eryson Moreira** (Avanade). Turma: GROWUP-SENAC-N2. A autoria de cada 
 
 ## Documentos do projeto
 
-- [Protótipo no Figma](https://www.figma.com/make/tJXFL2o4nYoZnZARUCkBLQ/Planner-Comercial-MVP-Design) e [documentação de design, tokens e capturas](documentacao/design/README.md)
+- [Protótipo no Figma Make](https://www.figma.com/make/tJXFL2o4nYoZnZARUCkBLQ/Planner-Comercial-MVP-Design) e [documentação de design, tokens e capturas](documentacao/design/README.md)
 - [Pasta de documentação da Squad 19](https://drive.google.com/drive/folders/1_4WXflZ5LvJ3yTbEgqiSV5Qw5S6jHoYp?usp=sharing)
 - [Análise e levantamento de requisitos do Split Pay e do Planner Comercial](https://docs.google.com/document/d/1QoIXru-uVBmSDMy6YKjTAkVvk_0Q2kk5_WnfubFtVPU/edit?usp=sharing)
 - [Documentação de requisitos V3, atualizada em 02/12/2026](documentacao/requisitos/V3_Documentacao_de_planejamento_Planner_Comercial.pdf) ([Word](documentacao/requisitos/V3_Documentacao_de_planejamento_Planner_Comercial.docx)); [versão V3 no Drive](https://docs.google.com/document/d/1Im3KDvwtpje7YdJog12cvH4eeJ2OwOkQ/edit?usp=sharing); [versão V2 no Drive](https://docs.google.com/document/d/13OdFEBoY3y_6TPt6pDJQwXycZW9mGdwy/edit?usp=sharing)

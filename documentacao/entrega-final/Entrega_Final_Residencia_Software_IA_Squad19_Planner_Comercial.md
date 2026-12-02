@@ -18,7 +18,10 @@ toc-title: Sumário
 | Repositório | https://github.com/lucasandare490/Avanade |
 | Conta de teste: usuário (e-mail) | `teste.planner.squad19@example.com` |
 | Conta de teste: senha | `Testepl@annersquad19` |
+| Perfil da conta de teste | Gerente, o administrador da loja, com acesso a todas as telas e ações. O site publicado não tem outro perfil de administrador: toda conta criada em **Cadastre-se** é Gerente da própria loja. |
 | Documentação de requisitos (V3) | https://docs.google.com/document/d/1Im3KDvwtpje7YdJog12cvH4eeJ2OwOkQ/edit?usp=sharing (também em `documentacao/requisitos/` no repositório) |
+| Pitch deck | https://canva.link/no37b980necue99 |
+| Protótipo no Figma Make | https://www.figma.com/make/tJXFL2o4nYoZnZARUCkBLQ/Planner-Comercial-MVP-Design |
 
 # 1. Link dos arquivos do MVP "AI-Powered"
 
@@ -141,7 +144,7 @@ Os dois casos estão também em `documentacao/ia/PROMPTS-QUE-FALHARAM.md` (uma p
 
 **Caso 2: texto livre misturava fato e conselho.** No v1, a explicação era um texto só. Qualquer orientação sobre o que fazer dependia do que o provedor escrevesse, e o sistema não tinha como separar o que era número do que era opinião. **Ajuste (v2):** a saída virou estrutura (`summary`, `attention`, `recommendations`, `limitations`); atenção e recomendação passaram a ser calculadas pelo servidor a partir do saldo, e a comparação de períodos usa texto determinístico, sem previsão nem relação de causa (`InterpretacaoTendencias`). **Validação:** `InterpretacaoTendenciasTest` cobre ausência de dados, base zero e arredondamento, e `ValidacaoExplicacaoFinanceiraTest` aceita saldo negativo quando ele existe nos fatos.
 
-**Como a equipe valida o resultado da IA em geral:** testes automáticos no CI (backend 90 de 90, frontend 157 de 157), revisão manual das telas com a conta de teste e regra fixa de que nenhum número da tela depende do texto da IA.
+**Como a equipe valida o resultado da IA em geral:** testes automáticos no CI (backend 90 de 90, frontend 157 de 157), revisão manual das telas com a conta de teste (usuário `teste.planner.squad19@example.com`, senha `Testepl@annersquad19`) e regra fixa de que nenhum número da tela depende do texto da IA.
 
 ### Ferramentas de IA usadas no desenvolvimento
 
@@ -149,7 +152,7 @@ A equipe usou ferramentas de IA como apoio, sempre com revisão e decisão human
 
 | Ferramenta | Uso |
 |---|---|
-| Figma Make | Protótipo de alta fidelidade das telas |
+| Figma Make | Protótipo de alta fidelidade das telas: [design no Figma Make](https://www.figma.com/make/tJXFL2o4nYoZnZARUCkBLQ/Planner-Comercial-MVP-Design) |
 | Claude (Anthropic) | Apoio em código, documentação e revisão |
 | ChatGPT | Apoio em pesquisa, textos e código |
 | Cursor | Editor com assistência de código |
@@ -162,6 +165,7 @@ Tudo o que entrou no projeto passou pelos testes automáticos e pela revisão da
 
 Material de apoio no repositório para a apresentação:
 
+- Pitch deck no Canva: https://canva.link/no37b980necue99
 - Roteiro do pitch: `documentacao/pitch/ROTEIRO-PITCH.md` (também em Word e PDF).
 - Roteiro da demonstração: `frontend/documentacao/ROTEIRO-DE-DEMONSTRACAO.md`.
 - Fatos de IA para os itens 2.2 e 2.3: seções 1.2 e 1.5 deste documento (custo atual zero por chamada, plano B quando a IA falha, validador contra alucinação, testes automáticos).
@@ -170,9 +174,9 @@ Material de apoio no repositório para a apresentação:
 
 | Integrante | Responsabilidades |
 |---|---|
-| Thayná Batista da Silva | Scrum Master; design e prototipação; pesquisa; documentação de requisitos; README em português, inglês e espanhol; desenvolvimento e testes da entrega final (login seguro, temas, idiomas, explicações, acessibilidade, capital de giro, Reforma no caixa, deploy único no Render, correção da regra financeira da produção, conta de teste, contagem automática de testes e auditoria) |
+| Thayná Batista da Silva | Scrum Master; design e prototipação ([Figma Make](https://www.figma.com/make/tJXFL2o4nYoZnZARUCkBLQ/Planner-Comercial-MVP-Design)); pesquisa; [documentação de requisitos V3](https://docs.google.com/document/d/1Im3KDvwtpje7YdJog12cvH4eeJ2OwOkQ/edit?usp=sharing); README em português, inglês e espanhol; desenvolvimento e testes da entrega final (login seguro, temas, idiomas, explicações, acessibilidade, capital de giro, Reforma no caixa, deploy único no Render, correção da regra financeira da produção, conta de teste, contagem automática de testes e auditoria) |
 | Kássio Lima de Oliveira | Desenvolvimento do back-end e do banco de dados; deploy do projeto; participação nas validações do front-end; primeira versão da explicação do caixa |
 | Lucas André Cardoso de Lima | Primeira versão do painel web e do aplicativo Android; relatórios, despesas e projeção; validador e versão 2 da explicação do caixa, sugestão de categoria e explicação do split; testes e documentação dos contratos da API |
 | Kleysson Teixeira da Cruz Junior | Organização das demandas; quadro no Trello; jornada, fluxo de valor e mapa de navegação; entrevistas com usuários; repositório inicial no GitHub; registro no Discord |
-| Heitor Sette Couto de Melo | Análise e compreensão do problema; proposta da solução em paralelo com a equipe; estrutura de comunicação do pitch; apresentação do pitch |
+| Heitor Sette Couto de Melo | Análise e compreensão do problema; proposta da solução em paralelo com a equipe; estrutura de comunicação do pitch; apresentação do [pitch deck](https://canva.link/no37b980necue99) |
 | James Bernardino da Silva Neto | Testes de funcionalidade; pesquisa sobre a legislação |
