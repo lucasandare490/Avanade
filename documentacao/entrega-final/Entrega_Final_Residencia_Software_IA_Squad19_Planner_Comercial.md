@@ -1,11 +1,11 @@
 ---
-title: "Entrega Final | Residência em Software & IA"
-subtitle: "Planner Comercial — Split Tributário · Squad 19 · Grow Up 2026.2 · Avanade"
+title: "Entrega final Squad 19 - Avanade - Senac-PE"
+subtitle: "Residência em Software & IA · Planner Comercial — Split Tributário · Grow Up 2026.2"
 lang: pt-BR
 toc-title: Sumário
 ---
 
-# Entrega Final — Planner Comercial (Squad 19)
+# Planner Comercial — Split Tributário
 
 - **Projeto:** Planner Comercial — Split Tributário, planejamento de caixa para o pequeno comerciante não se descapitalizar com o split payment da Reforma Tributária.
 - **Residência:** Grow Up 2026.2 (Porto Digital e Faculdade Senac de Pernambuco), com a empresa parceira Avanade.
