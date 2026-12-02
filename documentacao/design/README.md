@@ -11,7 +11,7 @@ Design e prototipação de alta fidelidade: **Thayná Batista da Silva**.
 | [DESIGN_TOKENS.css](DESIGN_TOKENS.css) / [DESIGN_TOKENS.json](DESIGN_TOKENS.json) | Cores, tipografia, espaçamentos e raios medidos no protótipo |
 | [capturas/](capturas/) | 158 capturas das telas do protótipo (desktop e celular) e `metrics.json` com as medidas |
 
-O protótipo interativo está no [Figma](https://www.figma.com/make/tJXFL2o4nYoZnZARUCkBLQ/Planner-Comercial-MVP-Design). A implementação ajustou cinco tons de cor para atingir contraste WCAG AA; veja a seção 6 do [registro da entrega final](../ENTREGA-FINAL-2026-11-18.md).
+O protótipo interativo está no [Figma](https://www.figma.com/make/tJXFL2o4nYoZnZARUCkBLQ/Planner-Comercial-MVP-Design?fullscreen=1&t=eHnrGK6MEaRFtph4-1&code-node-id=0-6). A implementação ajustou cinco tons de cor para atingir contraste WCAG AA; veja a seção 6 do [registro da entrega final](../ENTREGA-FINAL-2026-11-18.md).
 
 Para gerar de novo o .docx e o .pdf depois de editar o .md:
 

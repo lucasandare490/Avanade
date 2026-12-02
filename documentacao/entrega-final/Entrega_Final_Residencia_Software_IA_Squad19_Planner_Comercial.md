@@ -21,7 +21,7 @@ toc-title: Sumário
 | Perfil da conta de teste | Gerente, o administrador da loja, com acesso a todas as telas e ações. O site publicado não tem outro perfil de administrador: toda conta criada em **Cadastre-se** é Gerente da própria loja. |
 | Documentação de requisitos (V3) | https://docs.google.com/document/d/1Im3KDvwtpje7YdJog12cvH4eeJ2OwOkQ/edit?usp=sharing (também em `documentacao/requisitos/` no repositório) |
 | Pitch deck | https://canva.link/no37b980necue99 (PowerPoint em `documentacao/pitch/Pitch_Deck_Split_Payment_e_credito.pptx` no repositório) |
-| Protótipo no Figma Make | https://www.figma.com/make/tJXFL2o4nYoZnZARUCkBLQ/Planner-Comercial-MVP-Design |
+| Protótipo no Figma Make | https://www.figma.com/make/tJXFL2o4nYoZnZARUCkBLQ/Planner-Comercial-MVP-Design?fullscreen=1&t=eHnrGK6MEaRFtph4-1&code-node-id=0-6 |
 
 # 1. Link dos arquivos do MVP "AI-Powered"
 
@@ -152,7 +152,7 @@ A equipe usou ferramentas de IA como apoio, sempre com revisão e decisão human
 
 | Ferramenta | Uso |
 |---|---|
-| Figma Make | Protótipo de alta fidelidade das telas: [design no Figma Make](https://www.figma.com/make/tJXFL2o4nYoZnZARUCkBLQ/Planner-Comercial-MVP-Design) |
+| Figma Make | Protótipo de alta fidelidade das telas: [design no Figma Make](https://www.figma.com/make/tJXFL2o4nYoZnZARUCkBLQ/Planner-Comercial-MVP-Design?fullscreen=1&t=eHnrGK6MEaRFtph4-1&code-node-id=0-6) |
 | Claude (Anthropic) | Apoio em código, documentação e revisão |
 | ChatGPT | Apoio em pesquisa, textos e código |
 | Cursor | Editor com assistência de código |
@@ -174,7 +174,7 @@ Material de apoio no repositório para a apresentação:
 
 | Integrante | Responsabilidades |
 |---|---|
-| Thayná Batista da Silva | Scrum Master; design e prototipação ([Figma Make](https://www.figma.com/make/tJXFL2o4nYoZnZARUCkBLQ/Planner-Comercial-MVP-Design)); pesquisa; [documentação de requisitos V3](https://docs.google.com/document/d/1Im3KDvwtpje7YdJog12cvH4eeJ2OwOkQ/edit?usp=sharing); README em português, inglês e espanhol; desenvolvimento e testes da entrega final (login seguro, temas, idiomas, explicações, acessibilidade, capital de giro, Reforma no caixa, deploy único no Render, correção da regra financeira da produção, conta de teste, contagem automática de testes e auditoria) |
+| Thayná Batista da Silva | Scrum Master; design e prototipação ([Figma Make](https://www.figma.com/make/tJXFL2o4nYoZnZARUCkBLQ/Planner-Comercial-MVP-Design?fullscreen=1&t=eHnrGK6MEaRFtph4-1&code-node-id=0-6)); pesquisa; [documentação de requisitos V3](https://docs.google.com/document/d/1Im3KDvwtpje7YdJog12cvH4eeJ2OwOkQ/edit?usp=sharing); README em português, inglês e espanhol; desenvolvimento e testes da entrega final (login seguro, temas, idiomas, explicações, acessibilidade, capital de giro, Reforma no caixa, deploy único no Render, correção da regra financeira da produção, conta de teste, contagem automática de testes e auditoria) |
 | Kássio Lima de Oliveira | Desenvolvimento do back-end e do banco de dados; deploy do projeto; participação nas validações do front-end; primeira versão da explicação do caixa |
 | Lucas André Cardoso de Lima | Primeira versão do painel web e do aplicativo Android; relatórios, despesas e projeção; validador e versão 2 da explicação do caixa, sugestão de categoria e explicação do split; testes e documentação dos contratos da API |
 | Kleysson Teixeira da Cruz Junior | Organização das demandas; quadro no Trello; jornada, fluxo de valor e mapa de navegação; entrevistas com usuários; repositório inicial no GitHub; registro no Discord |

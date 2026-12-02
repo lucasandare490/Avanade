@@ -129,7 +129,7 @@ export function TelaConfiguracoes({
         <p>Projeto acadêmico Squad 19 · GrowUp/Senac com Avanade.</p>
         <a
           className="link"
-          href="https://www.figma.com/make/tJXFL2o4nYoZnZARUCkBLQ/Planner-Comercial-MVP-Design"
+          href="https://www.figma.com/make/tJXFL2o4nYoZnZARUCkBLQ/Planner-Comercial-MVP-Design?fullscreen=1&t=eHnrGK6MEaRFtph4-1&code-node-id=0-6"
           target="_blank"
           rel="noreferrer"
         >
