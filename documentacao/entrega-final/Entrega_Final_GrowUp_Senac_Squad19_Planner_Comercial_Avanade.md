@@ -28,16 +28,16 @@ lang: pt-BR
 | Perfil da conta de teste | Gerente, o administrador da loja, com acesso a todas as telas e ações. O site publicado não tem outro perfil de administrador: toda conta criada em **Cadastre-se** é Gerente da própria loja. |
 | Documentação de requisitos (V3) | https://docs.google.com/document/d/1Im3KDvwtpje7YdJog12cvH4eeJ2OwOkQ/edit?usp=sharing |
 | Pitch deck | https://canva.link/no37b980necue99 (PowerPoint em `documentacao/pitch/Pitch_Deck_Split_Payment_e_credito.pptx` no repositório) |
-| Protótipo no Figma Make | https://www.figma.com/make/tJXFL2o4nYoZnZARUCkBLQ/Planner-Comercial-MVP-Design |
+| Protótipo no Figma Make | https://www.figma.com/make/tJXFL2o4nYoZnZARUCkBLQ/Planner-Comercial-MVP-Design?fullscreen=1&t=eHnrGK6MEaRFtph4-1&code-node-id=0-6 |
 | Repositório | https://github.com/lucasandare490/Avanade |
-| Documento produzido por | Thayná Batista da Silva — design e prototipação de alta fidelidade ([Figma Make](https://www.figma.com/make/tJXFL2o4nYoZnZARUCkBLQ/Planner-Comercial-MVP-Design)), pesquisa e [levantamento de requisitos](https://docs.google.com/document/d/1QoIXru-uVBmSDMy6YKjTAkVvk_0Q2kk5_WnfubFtVPU/edit?usp=sharing), [documentação de requisitos V3](https://docs.google.com/document/d/1Im3KDvwtpje7YdJog12cvH4eeJ2OwOkQ/edit?usp=sharing), README (PT/EN/ES), Scrum Master e testes |
+| Documento produzido por | Thayná Batista da Silva — design e prototipação de alta fidelidade ([Figma Make](https://www.figma.com/make/tJXFL2o4nYoZnZARUCkBLQ/Planner-Comercial-MVP-Design?fullscreen=1&t=eHnrGK6MEaRFtph4-1&code-node-id=0-6)), pesquisa e [levantamento de requisitos](https://docs.google.com/document/d/1QoIXru-uVBmSDMy6YKjTAkVvk_0Q2kk5_WnfubFtVPU/edit?usp=sharing), [documentação de requisitos V3](https://docs.google.com/document/d/1Im3KDvwtpje7YdJog12cvH4eeJ2OwOkQ/edit?usp=sharing), README (PT/EN/ES), Scrum Master e testes |
 | Organização da equipe, Trello e entrevista com pessoas usuárias | Kleysson Teixeira da Cruz Junior |
 
 ### Equipe
 
 | Pessoa | Papel na squad |
 |---|---|
-| Thayná Batista da Silva | Scrum Master; design e prototipação ([Figma Make](https://www.figma.com/make/tJXFL2o4nYoZnZARUCkBLQ/Planner-Comercial-MVP-Design)); pesquisa; [documentação de requisitos V3](https://docs.google.com/document/d/1Im3KDvwtpje7YdJog12cvH4eeJ2OwOkQ/edit?usp=sharing); README em português, inglês e espanhol; testes; implementação da entrega final (login seguro, tema, idiomas, explicações, acessibilidade, capital de giro, Reforma no caixa, deploy único no Render, correção da regra financeira da produção, correções e auditoria); conta de teste, contagem automática de testes e registro do que cada pessoa fez |
+| Thayná Batista da Silva | Scrum Master; design e prototipação ([Figma Make](https://www.figma.com/make/tJXFL2o4nYoZnZARUCkBLQ/Planner-Comercial-MVP-Design?fullscreen=1&t=eHnrGK6MEaRFtph4-1&code-node-id=0-6)); pesquisa; [documentação de requisitos V3](https://docs.google.com/document/d/1Im3KDvwtpje7YdJog12cvH4eeJ2OwOkQ/edit?usp=sharing); README em português, inglês e espanhol; testes; implementação da entrega final (login seguro, tema, idiomas, explicações, acessibilidade, capital de giro, Reforma no caixa, deploy único no Render, correção da regra financeira da produção, correções e auditoria); conta de teste, contagem automática de testes e registro do que cada pessoa fez |
 | Kássio Lima de Oliveira | Desenvolvimento do back-end e do banco de dados; deploy do projeto (Render e Vercel); participação nas validações do front-end; integração backend–frontend; Supabase |
 | Lucas André Cardoso de Lima | Primeira versão do painel web (React e TypeScript) e do aplicativo Android (Kotlin); venda simulada, histórico e detalhe; despesas, comparação entre períodos, projeção e caixa semanal; no back-end, cadastro da loja e do gerente, edição do estabelecimento por permissão, relatórios com CSV, sugestão de categorias, regra vigente na data da venda e recuperação do split; contratos da API com exemplos; revisão dos 516 critérios; testes, acessibilidade e telas menores; verificação da restauração do banco; relatórios, roteiro e dados da demonstração; apresentação na mentoria; pacote de hospedagem |
 | Kleysson Teixeira da Cruz Junior | Organização e divisão das demandas da equipe; estruturação e atualização do quadro no Trello, com as demandas da equipe de desenvolvimento; jornada e fluxo de valor visual e mapa de navegação visual para a equipe de desenvolvimento, junto com a documentação de requisitos; entrevistas com pessoas usuárias e auxílio na pesquisa de campo; auxílio na elaboração da documentação; criação e compartilhamento do repositório inicial no GitHub; registro das atividades no Discord; suporte nas demandas gerais do projeto |
@@ -52,7 +52,7 @@ lang: pt-BR
 | Ponto | Entrega parcial | Entrega final |
 |---|---|---|
 | Problema central | Confundido com a solução: o foco era *como recolher o imposto de cada venda* | **Descapitalização** do comerciante com o desconto automático do imposto no pagamento (correção pedida pelo mentor) |
-| Código | Iniciando; protótipo no [Figma Make](https://www.figma.com/make/tJXFL2o4nYoZnZARUCkBLQ/Planner-Comercial-MVP-Design) | MVP publicado: API Java com PostgreSQL, site React, cliente Android |
+| Código | Iniciando; protótipo no [Figma Make](https://www.figma.com/make/tJXFL2o4nYoZnZARUCkBLQ/Planner-Comercial-MVP-Design?fullscreen=1&t=eHnrGK6MEaRFtph4-1&code-node-id=0-6) | MVP publicado: API Java com PostgreSQL, site React, cliente Android |
 | Login | Planejado | Cadastro, login, bloqueio após 5 tentativas, recuperação de conta, lembrar de mim |
 | Crédito | Futuro | Capital de giro dentro do app, com parceiro plugável (simulado no MVP) |
 | Acessibilidade e idiomas | — | Tema claro/escuro/sistema, português/inglês/espanhol, ícone "i" com explicação em cada informação, contraste WCAG AA |
@@ -319,7 +319,7 @@ Defeitos antigos encontrados e corrigidos: as rotas de recuperação de senha ex
 
 ### O que fizemos
 
-- Definição do produto, personas, cenários e backlog; protótipo de alta fidelidade no [Figma Make](https://www.figma.com/make/tJXFL2o4nYoZnZARUCkBLQ/Planner-Comercial-MVP-Design).
+- Definição do produto, personas, cenários e backlog; protótipo de alta fidelidade no [Figma Make](https://www.figma.com/make/tJXFL2o4nYoZnZARUCkBLQ/Planner-Comercial-MVP-Design?fullscreen=1&t=eHnrGK6MEaRFtph4-1&code-node-id=0-6).
 - Implementação do núcleo de split simulado, do Planner (caixa, projeção, simulação, relatórios) e do cliente Android.
 - Publicação do site (Vercel) e da API (Render) com banco gerenciado (Supabase).
 - Na entrega final: correção do problema central, segurança do login, acessibilidade, idiomas, explicações contextuais, documentação trilíngue e verificações de auditoria.
